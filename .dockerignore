@@ -1,0 +1,19 @@
+# Keep the Docker build context small and free of secrets.
+# The image is built from pom.xml, mvnw, .mvn/ and src/ only.
+
+# Build output (the Dockerfile builds its own)
+target
+
+# Version control
+.git
+
+# IDE files
+.idea
+**/*.iml
+
+# Secrets: real credentials must never be baked into an image
+.env
+
+# Logs
+logs
+**/*.log

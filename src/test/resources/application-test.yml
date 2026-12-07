@@ -1,0 +1,10 @@
+# Test-only accounts; the values must match com.sacumen.roombook.TestUsers.
+roombook:
+  security:
+    users:
+      - username: test-admin
+        password: admin-secret
+        roles: [ADMIN]
+      - username: test-user
+        password: user-secret
+        roles: [USER]
